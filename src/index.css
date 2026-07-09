@@ -1,0 +1,49 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Saira:wght@100..900&display=swap");
+
+/* Import Tailwind CSS */
+@import "tailwindcss";
+* {
+  font-family: Saira, sans-serif;
+}
+
+/* Custom theme colors for the project */
+@theme {
+  --color-dark-100: #1a1a1a;
+  --color-dark-200: #1f1f1f;
+  --color-dark-300: #2d2d2d;
+  --color-dark-400: #3d3d3d;
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
+  --color-blue: #3b82f6;
+}
+
+/* Custom theme colors for the project */
+.typewriter {
+  overflow: hidden;
+  border-right: 0.15rem solid #8b5cf6;
+  white-space: nowrap;
+  width: 0;
+  animation:
+    typing 3s steps(20, end) forwards,
+    blink-cart 0.75s step-end infinite;
+}
+
+/* Cursor blinking animation */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 15ch;
+  } /*match the number of character*/
+}
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #8b5cf6;
+  }
+}
